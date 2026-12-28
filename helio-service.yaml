@@ -1,0 +1,8 @@
+schema_version: 1
+service_id: f2efa20d-29fe-4908-95be-02bcf22276e9
+owner_group_id: cert-team-a
+declares_no_api: true
+docs:
+  overview: docs/overview.md
+runbooks:
+  - docs/runbook.md
